@@ -3,258 +3,232 @@ name: saas-pricing-model
 description: >
   Use this skill whenever a SaaS founder needs to decide which pricing model
   to use — freemium, free trial, paid-only, or a hybrid. Trigger on: "should
-  I have a free plan", "freemium vs free trial", "should I charge from day one",
-  "should I require a credit card", "what pricing model should I use", "is
-  freemium right for me", "should my product be free to start", "how do
-  competitors structure their free access", "should I do a trial or a free tier",
-  "reverse trial", "opt-in vs opt-out trial", "paid-only SaaS", "when should I
-  go freemium", "free plan strategy", or any question about the fundamental
-  structure of how users access the product before paying. This skill provides
-  conversion benchmarks, real examples from Notion, ClickUp, Monday.com, Linear,
-  and Airtable, and a decision framework for choosing the right model at the
-  right stage.
+  I have a free plan", "freemium or free trial", "should I charge from day one",
+  "is freemium right for me", "free vs paid", "should I do a trial", "what's the
+  difference between freemium and free trial", "how do competitors structure free
+  access", "reverse trial", "should I gate everything behind payment", "free plan
+  pros and cons", "trial length", "credit card required or not", "opt-in vs
+  opt-out trial", "should my SaaS be free to start", or any question about the
+  fundamental access model before users pay. This skill delivers a decision
+  framework with real conversion benchmarks, model comparisons, and a structured
+  recommendation process based on product type, audience, and stage.
 ---
 
 # SaaS Pricing Model
 
-## The four models — defined clearly
+## The decision that shapes everything downstream
 
-Before choosing, understand what each model actually means. These are frequently
-conflated.
+Your pricing model — how users access the product before paying — determines
+your acquisition volume, conversion rate, sales motion, and CAC. Get it wrong
+and either the top of funnel collapses (too restrictive) or conversion never
+happens (too generous). Every other pricing decision is secondary to this one.
+
+There are four models. Each has a distinct use case.
+
+---
+
+## The four models
 
 ### 1. Freemium
-Users get permanent free access to a limited version of the product. No time
-limit. No credit card required. Upgrade when they hit limits or want premium
-features.
+Users access a permanently free tier with no time limit. Upgrade when they
+hit usage limits or need advanced features.
 
-**Examples:** Notion (unlimited pages, solo), ClickUp (unlimited tasks),
-Linear (250 active issues), Asana (up to 10 users), Monday.com (2 seats).
+**Real conversion rates:**
+- Visitor-to-signup: 13–16% (highest of all models)
+- Free-to-paid conversion: 2–5% median across B2B SaaS
+- Notion: estimated 4–5% free-to-paid
+- ClickUp: 60% of paying customers started on free plan
+- Slack: ~30% of free teams eventually convert
 
-### 2. Opt-in free trial
-Users get full product access for a fixed period (7, 14, or 30 days) with no
-credit card required. After the trial ends, they either convert or lose access.
+**Works when:**
+- The product delivers value to solo users immediately
+- Virality and word-of-mouth are the primary acquisition channels
+- Marginal cost per free user is near zero
+- Network effects exist — product becomes more useful as more people use it
+- You are targeting bottoms-up adoption inside companies
+- Time-to-value is under 10 minutes
 
-**Examples:** Most B2B SaaS pre-2018. Less common now for PLG products.
+**Fails when:**
+- Free users cost money to serve (high support, expensive compute)
+- The product requires onboarding help to reach value
+- Your market is small — free users dilute focus without meaningful conversion
+- Sales-led motion is needed — enterprise buyers distrust free tiers
 
-### 3. Opt-out free trial (credit card required)
-Users enter payment details upfront, get full access for a trial period, then
-are charged automatically unless they cancel. Higher friction at signup but
-dramatically higher conversion.
-
-**Examples:** Traditional enterprise SaaS, some SMB tools. Rarely used in
-modern productivity SaaS.
-
-### 4. Paid-only
-No free tier, no trial. Users pay before accessing the product. Requires
-strong brand awareness or a clear referral-driven pipeline.
-
-**Examples:** Basecamp ($299/month flat), some niche B2B vertical tools.
-
-### 5. Reverse trial (hybrid — the 2025 standard)
-Users sign up free and immediately get full premium access for 14 days. After
-the trial, they downgrade to the permanent free tier rather than losing access
-entirely. Best of both worlds: trial conversion psychology plus freemium
-retention safety net.
-
-**Examples:** Monday.com (free up to 2 users, 14-day Pro trial on signup),
-Notion (full Business trial on signup before settling into free tier).
+**Companies using it:** Notion, ClickUp, Asana (up to 10 users), Linear,
+Airtable (record limits), Slack, Figma, Loom
 
 ---
 
-## Conversion benchmarks — the numbers that drive the decision
+### 2. Opt-in Free Trial (no credit card required)
+Full product access for a fixed period — typically 14 or 30 days — then
+requires upgrade or account closes/downgrades.
 
-These are the most important numbers in this decision, Sir. Source: ProfitWell,
-ProductLed, Crazy Egg aggregate data.
+**Real conversion rates:**
+- Visitor-to-signup: 8–10%
+- Trial-to-paid conversion: 17–18% median
+- Significantly higher than freemium because users self-select with intent to evaluate
 
-| Model | Visitor → Signup | Signup → Paid | Notes |
-|-------|-----------------|---------------|-------|
-| Freemium | 13–16% | 2–5% | High volume, low conversion |
-| Opt-in free trial | 8–10% | 17–18% | Lower volume, higher conversion |
-| Opt-out trial (CC required) | 2–5% | 48–51% | Low volume, very high conversion |
-| Reverse trial | 12–15% | 8–14% | Best balance for PLG |
-| Paid-only | 1–3% | 60–80% | Tiny funnel, needs brand |
+**Works when:**
+- The product requires time to demonstrate value
+- You want to qualify users before they become free plan squatters
+- The product has meaningful compute or support cost per user
+- You have a sales team following up on trial starts
+- ACV is high enough to justify active trial management
 
-**The key insight:** freemium generates 2–3x more signups than free trials,
-but converts at 5–8x lower rates. The math only works if your product has
-strong viral mechanics or very low marginal cost per free user.
+**Trial length benchmarks:**
+- 7 days: forces urgency, works for simple products with fast time-to-value
+- 14 days: the industry standard — long enough to evaluate, short enough to convert
+- 30 days: appropriate for complex products requiring team adoption
+- Never go beyond 30 days — conversion rates drop sharply past this point
 
-ClickUp's data point: **60% of paying customers started on the free plan.**
-This is the strongest argument for freemium in productivity SaaS — the free
-tier is not charity, it's a long-duration acquisition channel.
-
----
-
-## Decision framework: which model fits your situation
-
-Work through these four questions in order.
-
-### Question 1: What is your marginal cost per free user?
-
-If free users cost you meaningful money to serve (compute, storage, AI
-inference, support), freemium economics deteriorate fast.
-
-- **Near-zero marginal cost** (task managers, note-taking, project boards):
-  freemium works well
-- **Meaningful marginal cost** (video, AI-heavy features, data processing):
-  cap free usage hard or use a reverse trial instead
-- **High marginal cost** (transcription, rendering, LLM calls per action):
-  paid-only or opt-out trial
-
-### Question 2: How long is your time-to-value?
-
-- **Under 10 minutes to aha moment:** freemium or reverse trial — users
-  experience value before any commitment is required
-- **10 minutes to a few hours:** opt-in free trial with 14 days — enough
-  runway to reach value
-- **Days or weeks:** opt-out trial or paid pilot — long time-to-value
-  requires real skin in the game from the user
-- **Requires setup, data migration, or team coordination:** reverse trial
-  with white-glove onboarding
-
-### Question 3: Do you have strong viral / word-of-mouth mechanics?
-
-Freemium lives or dies on organic distribution. If your product:
-- Gets shared externally (Notion pages, ClickUp embeds, shared dashboards)
-- Invites teammates naturally (collaboration tools)
-- Gets mentioned in communities (dev tools, productivity tools)
-- Has a visible brand moment (Calendly booking links, Typeform forms)
-
-→ **Freemium is worth the lower conversion rate.** The top of funnel is
-doing your marketing.
-
-If none of the above apply, freemium just creates a large pool of users
-who never upgrade and never refer. Use an opt-in trial instead.
-
-### Question 4: What stage are you at?
-
-| Stage | Recommended model | Reason |
-|-------|------------------|--------|
-| Pre-launch / beta | Invite-only (no self-serve) | Validate PMF before scaling |
-| Early beta (under 1,000 users) | Freemium or reverse trial | Maximise learning |
-| Post-PMF, pre-scale | Reverse trial | Optimise conversion while building |
-| Growth stage | Freemium + sales assist | PLG motion feeds sales pipeline |
-| Mature | Freemium + enterprise tier | Full spectrum coverage |
+**Companies using it:** Monday.com (14-day trial on paid features), HubSpot
 
 ---
 
-## How the leaders chose their model
+### 3. Opt-out Free Trial (credit card required)
+Full product access for a fixed period. Credit card captured at signup.
+Auto-charges on day 14/30 unless cancelled.
 
-### Notion — Freemium (individual-first)
-Started as fully free for individuals. Teams required payment from early on.
-The individual freemium tier was their primary acquisition channel — students,
-creators, and professionals adopted it personally, then brought it into
-workplaces. Result: **95% organic traffic**, near-zero paid acquisition cost
-for years. The trade-off: very low free-to-paid conversion on the individual
-tier (~2–3%), compensated by enormous volume.
+**Real conversion rates:**
+- Visitor-to-signup: 2–4% (significant drop)
+- Trial-to-paid conversion: 48–51% (highest of all models)
 
-### ClickUp — Freemium (unlimited free tier)
-One of the most generous free tiers in productivity SaaS — unlimited tasks,
-unlimited members, unlimited storage (capped at 60MB). Calculated bet:
-eliminate every reason not to try ClickUp. **60% of paying customers entered
-via free.** The free tier is their largest sales team.
+**Works when:**
+- Product has very high time-to-value and trial experience is exceptional
+- Audience is sophisticated and comfortable with CC-required trials
+- You have robust cancellation flows to protect trust
 
-### Linear — Waitlist → Closed beta → Freemium
-Did not launch freemium immediately. Ran a year-long closed beta via waitlist
-(10,000 signups before launch). This created scarcity, prestige, and a
-community of evangelists before a single free user existed. Launched freemium
-only after validating that the product could retain paying teams. Critical
-lesson: freemium is not always the right Day 1 model.
-
-### Monday.com — Reverse trial
-Free plan limited to 2 seats (barely usable for teams) plus a 14-day full
-Pro trial on signup. Forces teams to experience the full product, then feel
-the downgrade. This is why Monday.com has exceptionally high enterprise
-conversion rates despite being a consumer-ish product on the surface.
-
-### Airtable — Freemium with hard record limits
-Generous free tier (1,000 records per base) that feels unlimited for
-exploration but hits a wall the moment any real workflow is built. The limit
-is perfectly calibrated: generous enough to validate the product, painful
-enough to force the upgrade decision within weeks of real use.
+**Avoid when:**
+- Targeting SMBs or individuals with low risk tolerance
+- Onboarding is not polished
+- Building consumer trust as a core brand value
 
 ---
 
-## The reverse trial: why it's the 2025 best practice
+### 4. Paid-only (no free access)
+Users pay from first interaction. No free tier, no trial. Sometimes
+demo-gated requiring a sales call first.
 
-The reverse trial solves the fundamental tension between freemium (high
-volume, low conversion) and free trials (low volume, high conversion).
+**Real conversion rates:**
+- Demo-to-close: 20–30% for well-qualified pipeline
+- Average deal size: highest of all models
+
+**Works when:**
+- ACV is high enough to justify sales-assisted acquisition ($500+/month minimum)
+- Product value requires demonstration
+- Market is small and well-defined
+- Switching costs are high and decisions are made by committees
+
+**Fails when:**
+- Targeting individual contributors or small teams
+- Word-of-mouth and virality are part of the growth strategy
+
+**Companies using it:** Salesforce (historically), Veeva, Procore, most
+enterprise vertical SaaS. Not appropriate for productivity SaaS targeting
+individuals or SMBs.
+
+---
+
+## The reverse trial: the 2025 best practice
+
+The highest-converting model for productivity SaaS in 2025 is the reverse
+trial — a hybrid that combines freemium volume with trial urgency.
 
 **How it works:**
-1. User signs up — no credit card
-2. Immediately gets full premium access for 14 days
-3. At day 14, downgraded to permanent free tier (not locked out)
-4. Upgrade prompts appear contextually when they hit downgrade limits
+1. User signs up — immediately gets full paid tier access (Business features)
+2. After 14 days — automatically downgrades to free tier
+3. At downgrade point — clear upgrade prompt showing exactly what they are losing
+4. If they do not upgrade — they retain free tier permanently (no deletion)
 
 **Why it outperforms standard freemium:**
-- Users experience premium value before forming habits around free-tier limits
-- Downgrade feels like a loss (loss aversion) — more powerful than
-  "you could gain X by upgrading"
-- Users who don't convert still stay active on the free tier, extending
-  the acquisition window indefinitely
+- Users experience full product value before deciding, not a crippled version
+- The downgrade moment triggers loss aversion — a powerful conversion mechanism
+- Free tier still exists so acquisition volume stays high
+- Conversion sits between standard freemium (2–5%) and opt-in trial (17–18%)
 
-**Implementation requirements:**
-- Your free tier must still be genuinely useful post-trial (no bait-and-switch)
-- Downgrade experience must be graceful — data preserved, nothing deleted
-- Re-upgrade prompts must be contextual, not spam
+**Companies using it:** Monday.com, HubSpot, Canva (effectively), multiple
+PLG-first SaaS companies post-2022.
 
 ---
 
-## Credit card requirement: when to demand it, when not to
+## Decision framework
 
-**Never require a credit card for productivity SaaS freemium.** The data is
-unambiguous: removing the credit card requirement increases signup rates by
-17–33% on average (Totango benchmark). The users lost to friction far outweigh
-the conversion lift from forcing intent.
+Answer these four questions in order:
 
-**Do require a credit card when:**
-- Your free tier has meaningful marginal cost (AI inference, video processing)
-- You're running an opt-out trial model deliberately
-- You're targeting enterprise buyers where intent qualification matters more
-  than volume
+**Q1: Is your marginal cost per free user near zero?**
+- Yes — freemium or reverse trial is viable
+- No — opt-in trial or paid-only
 
-**The hybrid approach:** offer both. "Start free — no card needed" as the
-primary CTA. Offer an accelerated full-access option ("Start Pro trial —
-enter card, cancel anytime") as a secondary path for high-intent visitors.
-Monday.com executes this precisely.
+**Q2: Can users reach a meaningful aha moment in under 10 minutes, alone?**
+- Yes — freemium or reverse trial
+- No — opt-in trial (give them guided time to find value)
+
+**Q3: Is your primary acquisition motion bottom-up or top-down?**
+- Bottom-up (individuals) — freemium or reverse trial
+- Top-down (enterprise) — opt-in trial or paid-only
+
+**Q4: Is your ACV above $500/month per account?**
+- Yes — opt-in trial or paid-only
+- No — freemium or reverse trial (self-serve is your only viable CAC)
+
+**Recommended outputs by answer pattern:**
+
+| Q1 | Q2 | Q3 | Q4 | Recommendation |
+|----|----|----|----|----|
+| Yes | Yes | Bottom-up | No | Freemium or Reverse Trial |
+| Yes | No | Bottom-up | No | Reverse Trial |
+| Yes | Yes | Bottom-up | Yes | Reverse Trial + sales overlay |
+| No | Either | Either | No | Opt-in Trial (14 days) |
+| No | Either | Top-down | Yes | Opt-in Trial + sales follow-up |
+| Either | Either | Top-down | Yes ($500+) | Paid-only or demo-gated |
+
+---
+
+## What the leaders chose and why
+
+| Company | Model | Reason |
+|---------|-------|--------|
+| Notion | Freemium | Individual adoption, team spread. Near-zero marginal cost. Instant aha via templates. |
+| ClickUp | Freemium | Bottom-up PLG. Unlimited free was aggressive positioning vs Asana. |
+| Monday.com | Reverse trial | 14-day full access + permanent free (2-seat limit). Maximises both volume and conversion. |
+| Asana | Freemium (capped) | Free up to 10 users — hits team size limit naturally at the right moment. |
+| Airtable | Freemium (record-limited) | Free forever but record cap triggers upgrade when workflows mature. |
+| Linear | Freemium (issue-limited) | Developer audience refuses CC-required trials. 250-issue limit calibrated to eng team size. |
 
 ---
 
 ## Common mistakes
 
-**Freemium too generous:** free tier so capable that users never need to
-upgrade. Basecamp made this mistake in their freemium era and abandoned the
-model. Your free tier should create genuine value AND genuine friction.
+**Freemium with no collaboration cliff**
+If free users can do everything a paid user can, conversion never happens.
+Every freemium tier needs at least one natural upgrade trigger tied to growth.
 
-**Freemium too restrictive:** free tier so limited that users never reach
-the aha moment. They churn before understanding why the product matters.
-The aha moment must be reachable on free.
+**30-day CC-required trial**
+Combining the low signup rate of CC-required with the long runway of 30 days.
+Worst of both worlds. If you require a CC, keep it to 7–14 days maximum.
 
-**Trial too short:** 7-day trials underperform 14-day trials significantly
-for collaboration tools. Teams need time to invite members, establish
-workflows, and experience the product together. 14 days minimum; 30 days
-for complex products with long setup times.
+**Deleting accounts after trial expires**
+Never delete. Downgrade to free. Users who leave data in your product return.
+Users whose accounts are deleted never do.
 
-**Switching models too early:** changing from freemium to paid-only (or
-vice versa) mid-growth disrupts existing users, signals instability to
-the market, and resets acquisition channels. Choose deliberately and commit
-for at least 12–18 months before evaluating.
+**One-size onboarding across model types**
+Freemium onboarding optimises for habit formation over weeks.
+Trial onboarding optimises for aha moment within 48 hours.
+These require completely different email sequences and in-app flows.
 
-**Not measuring model performance:** track cohort-level free-to-paid
-conversion by signup month. If it's declining, your free tier is too good.
-If signups are declining, your free tier is too weak.
+**Choosing paid-only to signal quality**
+It signals quality only if your brand is already established. For unknown
+startups, paid-only signals risk. Buyers who cannot trial will not commit.
 
 ---
 
 ## Output format for this skill
 
-When applying this skill to a specific product:
+When advising on pricing model selection:
 
-1. **Run through the four decision questions** — marginal cost, time-to-value,
-   viral mechanics, current stage
-2. **Recommend a specific model** with a one-sentence rationale
-3. **Define the free tier boundary** — exactly what's included and what's
-   gated
-4. **Set trial duration** if applicable (7 / 14 / 30 days and why)
-5. **Specify the credit card policy** — required or not, and the reasoning
-6. **Flag the primary conversion trigger** — the specific moment or limit
-   that should prompt the upgrade CTA
+1. Run the four-question framework against the specific product
+2. State a clear recommendation — one model, not "it depends"
+3. Identify the specific aha moment the model must deliver before any paywall
+4. Recommend trial length if applicable (7 / 14 / 30 days and why)
+5. Flag the upgrade trigger — the specific moment or limit that drives conversion
+6. Warn against the most likely mistake for this product type
