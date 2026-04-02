@@ -2,294 +2,250 @@
 name: saas-seat-vs-usage
 description: >
   Use this skill whenever a SaaS founder needs to decide between per-seat,
-  usage-based, flat-rate, or hybrid pricing models. Trigger on: "per seat vs
-  usage based", "should I charge per user", "how should I charge for AI
-  features", "usage based pricing", "per seat pricing", "flat rate pricing",
-  "how do I price my API", "charging per action", "charging per automation",
-  "how do I monetise AI in my product", "should I charge per workspace",
-  "seat based vs consumption", "how do I transition pricing models",
-  "hybrid pricing", "per user pricing", "how many seats should I include",
-  "pricing model transition", "should I charge for storage", "metered billing",
-  or any question about the fundamental mechanism by which customers are
-  charged. This skill covers the mechanics, revenue implications, customer
-  psychology, and transition strategy for every major SaaS billing model,
-  drawn from real data on how Notion, ClickUp, Monday.com, Airtable, Linear,
-  and the broader SaaS market structure their charging.
+  usage-based, flat-rate, or hybrid pricing models — or needs to understand
+  when and how to transition between them. Trigger on: "per seat vs usage
+  based", "should I charge per user", "how do I price AI features", "usage
+  based pricing", "flat rate pricing", "how do I price automations", "should
+  I charge for API calls", "consumption based pricing", "how do I add usage
+  limits", "my pricing doesn't scale with value", "how do I price for teams
+  of different sizes", "seat-based pricing", "per user per month", "pricing
+  model for AI SaaS", "hybrid pricing", "how does ClickUp price AI",
+  "monetising usage", or any question about the fundamental unit of value
+  that pricing should be built around. This skill draws on 2025–2026 SaaS
+  benchmark data and real pricing structures from Notion, ClickUp, Monday.com,
+  Asana, Airtable, and Linear.
 ---
 
 # SaaS Seat vs Usage Pricing
 
-## The four billing models — precisely defined
+## The four models — clearly defined
 
-These are the building blocks. Most mature SaaS products combine two or more.
+### 1. Per-seat (per-user)
+Price is set per user per month. Revenue scales directly with team adoption.
+Everyone who accesses the product pays.
 
-### Per-seat (per-user)
-Customers pay a fixed amount per user per month. Revenue scales with team
-size. Simple, predictable, and the dominant model in productivity SaaS.
+**Examples:** Asana ($10.99/user), Linear ($6.40/user), Monday.com ($9/seat),
+Notion ($10/user).
 
-**Revenue formula:** Seats × Price/seat = MRR
-**Examples:** Monday.com, Asana, Linear, most productivity SaaS
+**Revenue formula:** Users x price per seat = MRR
 
-### Usage-based (consumption)
-Customers pay for what they use — API calls, automation runs, AI requests,
-records processed, messages sent. Revenue scales with product usage.
+### 2. Usage-based (consumption)
+Price scales with how much of the product is consumed — API calls, AI
+inference, automation runs, records processed, messages sent, storage used.
+No usage = no charge. Heavy usage = higher bill.
 
-**Revenue formula:** Units consumed × Price/unit = MRR
-**Examples:** Stripe (per transaction), Twilio (per SMS), AWS (per compute)
+**Examples:** Twilio (per SMS), Stripe (per transaction), Snowflake (per
+compute second), AWS (per resource consumed).
 
-### Flat-rate
-One price for everything — unlimited users, unlimited usage. Simple to buy,
-simple to sell. Rarely used in modern SaaS because it leaves revenue on the
-table as accounts grow.
+**Revenue formula:** Units consumed x price per unit = MRR (variable)
 
-**Revenue formula:** Fixed monthly/annual fee = MRR
-**Examples:** Basecamp ($299/month flat), some niche B2B tools
+### 3. Flat-rate
+Single fixed price regardless of users or usage. One product, one price,
+everyone in.
 
-### Hybrid (per-seat base + usage add-ons)
-The 2025 standard. Per-seat pricing for core access, usage-based for
-incremental features — AI, automations, storage, API. Best of both worlds:
-predictable base revenue plus expansion revenue tied to value delivery.
+**Examples:** Basecamp ($299/month for unlimited users).
 
-**Revenue formula:** (Seats × Base price) + (Units × Usage price) = MRR
-**Examples:** ClickUp (seats + AI add-on), Notion (seats + AI tier),
-HubSpot (seats + contacts + emails)
+**Revenue formula:** Fixed monthly fee = MRR (no expansion revenue)
+
+### 4. Hybrid (per-seat base + usage-based add-ons)
+Per-seat pricing for core access, usage-based billing layered on top for
+high-cost or high-value features. The dominant model in 2025-2026.
+
+**Examples:** ClickUp ($7-$12/user/month base + $7/user/month for ClickUp
+Brain AI add-on), Notion (per-seat base + AI bundled into Business tier),
+HubSpot (per-seat CRM + usage-based contact limits + marketing email volume).
+
+**Revenue formula:** (Users x seat price) + (Units consumed x unit price) = MRR
 
 ---
 
 ## The data: why hybrid is winning
 
-Maxio's 2025 SaaS Benchmark Report — the most comprehensive dataset on
-pricing model performance — found:
+Maxio 2025 SaaS Benchmark Report across 2,400+ companies:
 
-| Model | Median annual growth | NRR | Complexity |
-|-------|---------------------|-----|------------|
-| Per-seat only | 14% | 104% | Low |
-| Usage-based only | 17% | 108% | High |
-| Hybrid | **21%** | **112%** | Medium |
-| Flat-rate | 9% | 97% | Very low |
+| Model | Median ARR Growth | Predictability | Expansion Revenue |
+|-------|------------------|----------------|-------------------|
+| Per-seat only | 17% | High | Medium |
+| Usage-based only | 14% | Low | High |
+| Flat-rate | 9% | Very high | None |
+| Hybrid | 21% | Medium-high | Very high |
 
-**The hybrid premium is real.** Hybrid models grow faster because they
-capture two expansion vectors simultaneously: team growth (more seats) and
-product adoption depth (more usage). Per-seat alone only captures team
-growth. Usage-based alone is volatile and hard to budget for.
+Hybrid wins because it captures two expansion vectors simultaneously: team
+growth (more seats) and product depth (more usage). OpenView Partners found
+that 65% of SaaS vendors now layer usage-based components onto per-seat
+pricing, up from 27% in 2020.
 
-65% of SaaS vendors now layer usage-based components onto per-seat pricing,
-up from 30% three years ago. This is not a trend — it's the new default.
-
----
-
-## Per-seat: when it's the right choice
-
-Per-seat works when:
-
-- The product's value scales directly with the number of people using it
-  (collaboration tools, project management, CRM)
-- Customers can easily predict their monthly cost (budget approval is easier)
-- Your product doesn't have meaningful per-user compute or AI costs
-- You're pre-product-market-fit and need simplicity to close deals fast
-- Your customers are SMB or mid-market (enterprise sometimes prefers flat
-  enterprise licenses)
-
-**The natural expansion motion:** as teams grow, seat count grows. This
-creates organic net revenue retention above 100% without any sales effort —
-the product itself drives expansion.
-
-**The ceiling problem:** per-seat has a natural ceiling at team size. Once
-a company has licensed all relevant employees, expansion stalls. This is
-why mature per-seat businesses layer in usage components.
-
-**Seat packaging decisions:**
-
-Minimum seats matter. Monday.com requires a minimum of 3 seats on all paid
-plans — this prevents "one person paying for a team" and ensures the
-collaboration dynamic that drives retention. Consider a minimum of 2–3 seats
-on your first paid tier.
-
-User types to define early:
-- **Full members** — pay full price, full access
-- **Guests/viewers** — external collaborators, free or heavily discounted
-- **Admins** — typically same price as members, sometimes a separate SKU
+Net dollar retention (NDR) by model:
+- Pure per-seat: median NDR ~105%
+- Hybrid: median NDR ~118%
+- Usage-based: median NDR ~124% (but with high revenue volatility)
 
 ---
 
-## Usage-based: when it's the right choice
+## Decision framework: which model for your product
 
-Usage-based works when:
+### Step 1: Identify your unit of value
 
-- There is a clear, measurable unit of value (API call, automation run,
-  AI message, record, email sent)
-- Marginal cost per unit is meaningful (AI inference, compute, storage)
-- Customers want to start small and scale up gradually
-- Your best customers use the product orders of magnitude more than your
-  worst customers (usage distribution is wide)
-- You're building developer tools, APIs, or infrastructure
+The pricing model must align with the unit that grows as customers get more
+value from the product. Ask: what increases as a customer succeeds with us?
 
-**The expansion motion:** revenue grows automatically as customers use the
-product more. No sales call required. Stripe's entire business is built on
-this — more transactions = more revenue, completely passively.
+| What scales with customer success | Model signal |
+|----------------------------------|--------------|
+| More people use the product | Per-seat |
+| More data processed or actions taken | Usage-based |
+| Team size is fixed but depth grows | Hybrid |
+| Customers are all roughly the same size | Flat-rate |
 
-**The problems with pure usage-based:**
+For productivity SaaS, the answer is almost always both people and usage
+grow together — pointing to hybrid.
 
-Budget unpredictability: customers can't forecast their bill. Finance teams
-resist. This is the primary reason pure usage-based fails in productivity
-SaaS — the buyers (team leads, operations managers) are not the same
-people as the technical users, and they need predictable costs.
+### Step 2: Assess your marginal cost structure
 
-Revenue volatility: a customer's usage drops in August (everyone on
-holiday) — your revenue drops too. Per-seat revenue is immune to this.
+Usage-based pricing only makes sense if your marginal cost scales with
+usage. If serving 10x more usage costs you 10x more, you need usage-based
+pricing to protect margins.
 
-The $0 month problem: usage-based customers who don't use the product
-generate zero revenue. Freemium per-seat customers at least stay in the
-funnel. Pure usage-based has no floor.
+| Cost structure | Pricing implication |
+|----------------|---------------------|
+| Near-zero marginal cost per action | Per-seat + soft usage limits |
+| Real compute cost per action (AI, video, rendering) | Usage-based or hybrid |
+| Storage-heavy | Per-seat + storage tiers |
+| API-heavy product | Usage-based on API calls |
 
----
+### Step 3: Consider your buyer's psychology
 
-## Hybrid: the architecture that scales
+**Per-seat:** predictable. Finance loves it. Easy to budget. Every new
+hire who needs access costs a known, approvable amount.
 
-The winning architecture for productivity SaaS in 2025:
+**Usage-based:** unpredictable for the buyer. Requires trust. Works best
+when value is directly proportional to usage. Fails when buyers fear
+runaway bills — which kills team-level adoption.
 
-```
-Base charge:     Per-seat (predictable, scales with team)
-Add-on layer 1:  AI features (per request or bundled at tier)
-Add-on layer 2:  Automations (per run above tier limit)
-Add-on layer 3:  Storage (per GB above tier limit)
-Add-on layer 4:  API (per call above tier limit)
-```
-
-**Real examples:**
-
-ClickUp: $7/user/month (Unlimited plan) + $7/user/month (ClickUp Brain AI)
-Notion: $20/user/month (Business, AI included) — bundled hybrid
-HubSpot: $50/seat/month + $0.0001 per marketing email + per contact tier
-Airtable: $20/seat/month + $5/1,000 automation runs above limit
-
-**The bundled vs metered AI decision:**
-
-Two valid approaches to AI monetisation:
-
-Option A — Bundle AI into higher tiers (Notion's approach, May 2025):
-- AI features included in Business and Enterprise only
-- Simpler billing, cleaner tier differentiation
-- Risk: undercharges heavy AI users, overcharges light users
-- Best for: products where AI is a core feature, not an optional add-on
-
-Option B — AI as a separate consumption add-on (ClickUp's approach):
-- $7/user/month for ClickUp Brain on top of base plan
-- Captures full value from heavy AI users
-- Risk: adds billing complexity, some users opt out
-- Best for: products where AI is powerful but optional
-
-The trend is toward bundling. By 2026, most major productivity SaaS has
-moved AI into tier definitions rather than keeping it as a metered add-on.
-The reason: AI usage is a strong retention signal. Users who use AI features
-churn at 40–60% lower rates. Gating it behind consumption pricing reduces
-AI adoption, which hurts retention.
+**Hybrid:** fixed, predictable base (easy to approve) plus variable
+components that align with deep value (easy to justify retrospectively).
+Risk: billing complexity that confuses customers.
 
 ---
 
-## Flat-rate: nearly always wrong for SaaS
+## How the leaders implement their models
 
-Basecamp's $299/month flat (unlimited users, unlimited projects) is the
-most famous example. It works for Basecamp because:
+### Monday.com — Pure per-seat with seat minimums
+Per seat with minimum seat requirements at higher tiers. No usage-based
+components. Revenue floor prevents small teams accessing team features
+at unfairly low prices. Simplicity at the cost of expansion depth.
 
-1. They have 20+ years of brand equity and a dedicated following
-2. They are explicitly anti-growth — profitability over scale
-3. Their customer base is long-tenured SMB with low churn
-4. They've publicly rejected VC growth pressure
+### ClickUp — Per-seat + AI add-on (hybrid)
+Core: $7/user/month or $12/user/month. ClickUp Brain: $7/user/month
+additional. The cleanest hybrid implementation: keep the base per-seat,
+add AI as a clean per-seat add-on. Reported 400% growth in AI sales
+year-over-year after introducing this model.
 
-For almost every other SaaS company, flat-rate pricing fails because:
+### Notion — Per-seat with AI bundled into tier
+Originally: AI as a $10/month flat add-on. Restructured May 2025: AI
+bundled into Business ($20/user) and above. Effect: increased ARPU,
+simplified pricing page, made AI feel native rather than bolted on.
+Lesson: start with add-on, move to bundle once AI is core to experience.
 
-- Revenue doesn't scale with value delivered
-- A 500-person company and a 5-person company pay the same price
-- No expansion revenue — growth requires new customer acquisition only
-- NRR is structurally capped near 100%
+### Airtable — Per-seat with usage-based record limits
+Record limits by tier: Free (1,000/base), Team ($20/seat, 50,000/base),
+Business ($45/seat, 125,000/base), Enterprise (unlimited). The record limit
+is usage-based in nature but structured as a tier benefit — predictable
+for buyers, effective as an upgrade trigger for Airtable.
 
-The only case for flat-rate: very early stage ($0–$500K ARR) as a temporary
-simplicity measure while validating PMF. Replace with per-seat the moment
-you have enough data to set seat prices confidently.
+### Linear — Pure per-seat, issue-count limit on free only
+Standard: $6.40/user. Business: ~$10/user. Free: 250 active issues.
+Deliberately simple — engineering teams value predictability. No usage-based
+components at any paid tier.
 
----
-
-## Transition strategy: moving between models
-
-The hardest pricing decisions are transitions — especially moving existing
-customers from one model to another.
-
-### Per-seat → Hybrid (most common transition)
-
-Trigger: you've added AI features or automations with meaningful marginal
-cost, and per-seat alone doesn't capture the value.
-
-**Approach:**
-1. Grandfather existing customers on current per-seat for 12 months
-2. New customers see hybrid pricing from launch date
-3. Communicate the change as "new features available" not "price increase"
-4. Give existing customers an opt-in to the new model with a discount incentive
-5. After 12 months, migrate remaining customers with 90 days notice
-
-**The fatal mistake:** announcing a pricing model change without a clear
-customer benefit story. Every communication must lead with what the customer
-gains, not what changes for them.
-
-### Flat-rate → Per-seat
-
-Trigger: you realise large customers are massively underpriced.
-
-**Approach:**
-1. Run a deal desk analysis — which customers would pay more, how much more
-2. Set the per-seat price such that the median customer pays roughly the
-   same or slightly less than flat-rate
-3. Large customers will pay more — position this as "fairer pricing"
-4. Lock in flat-rate customers with annual contracts before transitioning
-
-### Usage-based → Hybrid
-
-Trigger: customers are complaining about bill unpredictability; enterprise
-sales are being blocked by procurement.
-
-**Approach:**
-1. Introduce a monthly commitment tier ("commit to $X/month, pay overages
-   at reduced rate")
-2. This becomes the per-seat base over time as commitment tiers converge
-3. Never eliminate usage-based entirely — keep it as the overage mechanism
+### Asana — Per-seat with automation limits per tier
+Starter: $10.99/user. Advanced: $24.99/user. Automation rules capped per
+plan (25/month on Starter, unlimited on Advanced). Usage limits as upgrade
+triggers, not usage billing.
 
 ---
 
-## Benchmarks: what the leaders charge per unit
+## When to introduce usage-based pricing
 
-| Company | Base model | Usage components | ARPU (estimated) |
-|---------|-----------|-----------------|-----------------|
-| Monday.com | Per-seat ($9–$19/seat) | None (pure per-seat) | ~$400/account/month |
-| ClickUp | Per-seat ($7–$12/seat) | AI: $7/user/month | ~$200/account/month |
-| Notion | Per-seat ($10–$20/seat) | AI bundled in Business | ~$150/account/month |
-| Asana | Per-seat ($11–$25/seat) | None (pure per-seat) | ~$350/account/month |
-| Airtable | Per-seat ($20–$45/seat) | Automations, records | ~$500/account/month |
-| Linear | Per-seat ($6–$10/seat) | None (pure per-seat) | ~$80/account/month |
+Usage-based pricing is not appropriate at early stage for most productivity
+SaaS. Introduce it only when:
 
-Linear's low ARPU is deliberate — they compete on quality and speed, not
-price, and serve a niche (engineering teams) where adoption spreads virally
-within organisations. Their expansion comes from more teams adopting, not
-higher per-seat pricing.
+1. **You have a high-cost feature** — AI inference, video transcription,
+   large-scale data processing — where margin compression is real
+2. **You have consumption data** — you know what average and heavy users
+   consume, so you can set prices that work for both
+3. **You have billing infrastructure** — metering, aggregation, and
+   invoicing systems (Stripe Metered Billing, Chargebee, Maxio) in place
+4. **Your customers trust you** — usage-based billing fails when buyers
+   fear unpredictable bills
+
+**Recommended transition sequence:**
+
+- Stage 1 (pre-PMF): Per-seat only
+- Stage 2 (post-PMF, growth): Per-seat + soft usage limits as upgrade triggers
+- Stage 3 ($1M+ ARR): First usage-based add-on for highest-cost feature (AI)
+- Stage 4 ($5M+ ARR): Full hybrid — base + usage-based AI, storage, automations, API
 
 ---
 
-## The unit economics impact of each model
+## How to price AI features specifically
 
-**Per-seat:** CAC payback is predictable. LTV is (ARPU × gross margin) /
-monthly churn. Expansion MRR comes from seat additions only.
+Three proven approaches in 2025-2026:
 
-**Usage-based:** CAC payback is variable — fast-growing customers pay back
-CAC quickly, slow-growing ones take longer. LTV has a higher ceiling but
-higher variance. Monitor cohort-level usage growth rates.
+### Approach 1: Bundle into higher tier (Notion model)
+Include AI in Business and Enterprise only. No separate charge.
+- Pro: Clean pricing, AI feels native, drives tier upgrades
+- Con: You absorb all AI costs on Business tier, margin risk at scale
+- Best for: AI deeply integrated into core workflows
 
-**Hybrid:** Highest LTV ceiling. ARPU grows through both seat expansion and
-usage expansion simultaneously. The key metric is expansion MRR as a
-percentage of total MRR — target above 20% at growth stage.
+### Approach 2: Per-seat add-on (ClickUp model)
+Charge $5-$10/user/month for AI as a separate line item.
+- Pro: Only AI users pay, protects margin, clear value attribution
+- Con: Adds a decision point, two-line billing complexity
+- Best for: AI as a distinct capability, not core to every flow
 
-**The rule of thumb:** a healthy SaaS business should be able to grow
-revenue 15–20% annually from existing customers alone (NRR of 115–120%),
-without acquiring a single new customer. Hybrid models are the most
-reliable path to this.
+### Approach 3: Usage-based AI credits
+Charge per AI action, query, or token consumed.
+- Pro: Perfectly margin-aligned, scales precisely with value
+- Con: Unpredictable bills, complex to communicate, requires metering
+- Best for: Developer tools, API-first products, technical buyers
+
+**Recommendation for most productivity SaaS at early stage:** Start with
+Approach 1 (bundle into higher tier). If AI cost becomes a margin issue
+at scale, transition to Approach 2 (per-seat add-on).
+
+---
+
+## Flat-rate: when it works, when it doesn't
+
+Flat-rate worked for Basecamp ($299/month unlimited users) because their
+brand was strong, their target buyer values simplicity above all, and they
+explicitly rejected growth as a goal.
+
+Flat-rate fails for most SaaS because:
+- No expansion revenue — a customer going from 5 to 50 users pays the same
+- No price discrimination between tiny teams and large enterprises
+- Revenue depends entirely on new acquisition, not expansion
+
+The only case for flat-rate: you target a specific, fixed business size,
+your product's value does not scale with team size, and simplicity is your
+primary competitive differentiator.
+
+---
+
+## Transitioning between models safely
+
+**Safe transitions:**
+- Per-seat to hybrid: add usage-based component as optional add-on first.
+  Never change how existing customers are billed without notice.
+- Per-seat to higher per-seat: grandfather existing customers for 12 months,
+  communicate clearly, justify with new value delivered.
+- Free unlimited to capped free: 90-day grace period minimum, communicate
+  via personal email not in-app banners, offer meaningful upgrade discount.
+
+**Never do:**
+- Remove a feature from a paid tier without compensation
+- Introduce usage caps retroactively on existing annual plans
+- Change billing cycles without customer consent
 
 ---
 
@@ -297,13 +253,10 @@ reliable path to this.
 
 When applying this skill to a specific product:
 
-1. **Identify all value dimensions** — what grows as the customer gets more
-   value? (team size, usage volume, data volume, AI requests)
-2. **Recommend the primary billing model** with specific reasoning
-3. **Identify which dimensions warrant usage-based add-ons** vs bundling
-4. **Propose specific unit pricing** for any usage components
-5. **Define minimum seat requirements** and user type categories
-6. **Map the expansion motion** — how does revenue grow from existing customers
-   without sales intervention?
-7. **Flag transition risks** if the product is currently on a simpler model
-   that needs to evolve
+1. **Identify the unit of value** — what grows as the customer succeeds?
+2. **Assess marginal cost** — which features have real cost per use?
+3. **Recommend a specific model** with rationale
+4. **Design the hybrid structure** if applicable — what is per-seat, what
+   is usage-based, what the units are and how they are priced
+5. **Specify AI monetisation approach** — bundle, add-on, or credits
+6. **Define the transition roadmap** — what stage to introduce each component
