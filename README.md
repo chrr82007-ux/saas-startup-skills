@@ -1,4 +1,4 @@
-# Scofus Skills Library
+# SaaS Startup Skills
 
 A collection of 46 Claude micro-skills built from deep SaaS playbook research,
 modelled on how Notion, ClickUp, Monday.com, Asana, Airtable, and Linear
@@ -6,6 +6,9 @@ grew from zero to scale.
 
 Each skill is a standalone `.skill` file that can be installed into Claude
 to give it specialised, data-backed guidance for a specific SaaS decision.
+
+> **Open source.** Use these skills for any SaaS product — productivity tools,
+> vertical SaaS, developer tools, or anything subscription-based.
 
 ---
 
@@ -148,4 +151,4 @@ grew from zero to their current scale:
 - **Airtable** — $11B peak valuation, ~$200M ARR
 - **Linear** — $100M ARR, $1.25B valuation, 178 employees, profitable
 
-Built for Scofus — but applicable to any productivity SaaS.
+Built from real data. Applicable to any SaaS product at any stage.
