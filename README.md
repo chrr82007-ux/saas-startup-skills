@@ -152,3 +152,21 @@ grew from zero to their current scale:
 - **Linear** — $100M ARR, $1.25B valuation, 178 employees, profitable
 
 Built from real data. Applicable to any SaaS product at any stage.
+
+---
+
+## Downloading individual skills
+
+Pre-packaged `.skill` files are in the `releases/` folder, organised by domain.
+Download the `.skill` file for the skill you want and install it directly into Claude.
+
+```
+releases/
+└── 01-pricing-monetisation/
+    ├── saas-pricing-tiers.skill
+    ├── saas-pricing-model.skill
+    ├── saas-pricing-psychology.skill
+    ├── saas-seat-vs-usage.skill
+    ├── saas-enterprise-pricing.skill
+    └── saas-ai-monetisation.skill
+```
